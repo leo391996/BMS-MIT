@@ -1,0 +1,42 @@
+<div class="container">
+    <div class="row" style="margin-top: 3%;">
+      <div class="col-12 col-sm-12 col-md-4 col-lg-6 col-xl-6 col-xxl-6"  >
+        <div class="d-flex justify-content-center align-items-center">
+        <highcharts-chart 
+        [Highcharts]="Highcharts" 
+        [options]="voltagechart"
+        [(update)]="updateFlag">
+       </highcharts-chart>
+      </div>
+      </div>
+      <div class="col-12 col-sm-12 col-md-4 col-lg-6 col-xl-6 col-xxl-6" >
+        <div class="d-flex justify-content-center align-items-center">
+        <highcharts-chart 
+        [Highcharts]="Highcharts" 
+        [options]="currentchart"
+        [(update)]="updateFlag">
+       </highcharts-chart>
+    </div>
+      </div>
+    </div>
+    <div class="row" style="margin-top: 3%; margin-bottom: 2%;">
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 " >
+          <div class="d-flex justify-content-center align-items-center">
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="socchart"
+          [(update)]="updateFlag">
+         </highcharts-chart>
+        </div>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 " >
+          <div class="d-flex justify-content-center align-items-center">
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="kmphchart"
+          [(update)]="updateFlag">
+         </highcharts-chart>
+        </div>
+        </div>
+      </div>
+</div>

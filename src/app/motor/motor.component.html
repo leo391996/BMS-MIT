@@ -1,0 +1,35 @@
+<div class="container-fluid">
+  <div class="row ">
+    <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 "  >
+      <!-- <div class="voltage d-flex align-items-center justify-content-center" style="width: 100%;"> -->
+        <div  class="d-flex justify-content-center align-items-center" >
+        <highcharts-chart 
+          [Highcharts]="Highcharts"
+          [options]="voltagechart"
+          [(update)]="updateFlag">
+        </highcharts-chart>
+      </div>
+    </div>
+    <!-- class="d-flex justify-content-center align-items-center" -->
+    <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+      <div  class="d-flex justify-content-center align-items-center" >
+        <highcharts-chart 
+          [Highcharts]="Highcharts"
+          [options]="cutcurrentchart"
+          [(update)]="updateFlag">
+        </highcharts-chart>
+      </div>
+    </div>
+  </div>
+  <div class="row" style="margin-top: 2%;">
+    <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 ">
+      <div  class="d-flex justify-content-center align-items-center" >
+        <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="speedchart"
+          [(update)]="updateFlag"
+        ></highcharts-chart>
+      </div>
+    </div>
+  </div>
+</div>

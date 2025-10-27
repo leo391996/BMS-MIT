@@ -1,0 +1,30 @@
+ <div class="container-fluid"> 
+  <div class="row" >
+    <div class="col-12 col-xs-6 col-sm-12 col-md-6 col-lg-5 col-xl-5 col-xxl-5 " style="margin-top: 3%;">
+      <div class="d-flex justify-content-center align-items-center" >  
+      <apx-chart
+      [series]="soc.series"
+      [chart]="soc.chart"
+      [plotOptions]="soc.plotOptions"
+      [labels]="soc.labels"
+      [series]="socvalue">
+      </apx-chart>
+      </div>
+      <p class="soc1 text-center">Volt: {{this.sumvolt}} V&nbsp;&nbsp; Curr: {{this.current}} A</p>
+    </div>
+    <div class="col-12 col-xs-6 col-sm-12 col-md-6 col-lg-2 col-xl-2 col-xxl-2 " style="margin-top: 3%;">
+    </div>
+    <div class="col-12 col-xs-6 col-sm-12 col-md-6 col-lg-5 col-xl-5 col-xxl-5 " style="margin-top: 3%;">
+      <div  class="d-flex justify-content-center align-items-center" >
+      <apx-chart
+      [series]="kmph.series"
+      [chart]="kmph.chart"
+      [plotOptions]="kmph.plotOptions"
+      [labels]="kmph.labels"
+      [series]="kmphvalue">
+      </apx-chart>
+    <p class="soc2 text-center" >MotorSpeed:{{this.MotorSpeed}}RPM</p>
+    </div>
+    </div>
+  </div>
+ </div>

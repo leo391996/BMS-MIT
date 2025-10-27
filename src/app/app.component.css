@@ -1,0 +1,56 @@
+.container-fluid {
+  background-image: url('https://adventisimages.s3.us-east-2.amazonaws.com/manipal+bg2.png');
+  background-color: #212529;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
+}
+.custom-space {
+  margin-bottom: 20px;
+}
+.titlebar{
+  border: 1px solid #41270E;
+  padding: 10px;
+  padding-top: 5px; 
+  padding-bottom: 5px;
+  border-radius: 30px;
+  margin: auto 4%;
+  /* background-color: #3C2716; */
+  background-color: #947680;
+}
+#scrollableDiv {
+  height: 100%; 
+}
+.bottombar{
+  margin: auto 0%;
+  width: 100%;
+  /* background-image: url('https://powerlabpr2host.s3.ap-south-1.amazonaws.com/wepik--20240319042513FKzQ.png'); */
+  background-image: url('https://cstimesheetimg.s3.ap-south-1.amazonaws.com/wepik-nitttr-background-20240706083927YS7b.png');
+  /* margin-top: 5%; */
+  /* margin-bottom: 2%; */
+}
+.custom-width {
+  width: 100px;
+  height: 90px;
+  background-size: cover;
+  background-color: #b287b5;
+  /* background-color: #41270E; */
+}
+.list-inline-item {
+  margin-right: 0px; 
+}
+.image{
+  width:90px;
+  height:70px; 
+  margin-left: -12%; 
+  margin-top: -7%;
+}
+.active {
+  background-color: #ffd90056; /* Gold color */
+  border-color: #FFD700; /* Same color for border */
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.7); /* Glowing effect */
+  color: white;
+}
+
